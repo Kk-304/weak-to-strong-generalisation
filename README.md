@@ -1,4 +1,4 @@
-# weak-to-strong-mini
+# weak-to-strong-generalisation
 
 Can a strong model learn from a weak teacher and still beat it?
 
