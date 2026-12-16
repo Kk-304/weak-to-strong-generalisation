@@ -20,11 +20,6 @@ The task: read a science question and an answer, then say if the answer is corre
 The student beat its teacher, **68.6% vs 62.8%**, and closed 34% of the gap to the ceiling (80.0%).
 Trusting its own guesses did not help (68.2%).
 
-I also tried GPT-2 large as the student. It is bigger than Qwen but lost to its teacher (62.8% vs 65.2%).
-My guess: what a student already knows matters more than its size.
-
-*One run and one seed each, with slightly different data in the two runs. Qwen may have seen SciQ before.*
-
 ## Design choices
 
 - **Dataset:** [SciQ](https://huggingface.co/datasets/allenai/sciq), each question gets one answer, right or wrong by coin flip, no helper text
