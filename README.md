@@ -18,7 +18,17 @@ The task: read a science question and an answer, then say if the answer is corre
 ![Results chart](results.png)
 
 The student beat its teacher, **68.6% vs 62.8%**, and closed 34% of the gap to the ceiling (80.0%).
-Trusting its own guesses did not help (68.2%).
+
+Trusting its own guesses left overall accuracy about the same (68.2%), but the average hides a shift:
+
+| Test questions | Student | Student + conf |
+|---|---|---|
+| Teacher was wrong | 35% | **40%** |
+| Teacher was right | **88%** | 85% |
+
+The student copied fewer of its teacher's mistakes, but also lost some of what the teacher got right, so the two cancelled out.
+
+*One seed so far, so treat the confidence result as tentative. An earlier version of this README said the confidence loss "did not help". That was based on overall accuracy alone.*
 
 ## Design choices
 
